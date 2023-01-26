@@ -15,5 +15,5 @@
 * Unity XR
 
 # User Roles:
-* Administer - medical personnel administering therapy to the user
+* Therapy administer - medical personnel administering therapy to the user
 * User - recovery patient who is undergoing therapy for TBI
