@@ -1,20 +1,22 @@
 # Project Description:
 
 # Team Communication:
+* Text Message
+* Email
 
 # Members and Role Assignments:
-* Nicholas Brunsink
-* Andrew Davison
-* Morgan Glisson
+* Nicholas Brunsink - Lead Developer
+* Andrew Davison - Quality Assurance
+* Morgan Glisson - Project Manager
 
 # Feature List:
 
-# Data Required
+# Data Required:
 
 # Implementation Technologies:
 * Unity XR
 * UltimateXR (?)
 
 # User Roles:
-* Therapy administer - medical personnel administering therapy to the user
+* Safety Observer - medical personnel administering therapy to the user
 * User - recovery patient who is undergoing therapy for TBI
